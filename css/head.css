@@ -39,7 +39,7 @@ ul{
     color: rgb(0, 0, 0);;
 }
 .yordamchi{
-    background-image: url("/image4.png");
+    background-image: url("./image4.png");
     background-repeat: no-repeat;
     background-size: cover;
     display: flex;
@@ -87,3 +87,4 @@ h1{
     justify-content: start;
     margin-top: 30px;
 }
+
